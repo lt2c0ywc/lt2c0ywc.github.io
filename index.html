@@ -1,0 +1,1241 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>企鹅体育_体育直播在线观看_高清赛事视频平台</title>
+<meta name="description" content="企鹅体育官方网站，专注体育直播在线观看与高清赛事视频内容，汇集篮球、足球、电竞、综合体育等原创节目，为体育爱好者打造值得信赖的赛事内容社区。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f3a'/%3E%3Ccircle cx='32' cy='30' r='13' fill='none' stroke='%2300e0a3' stroke-width='4'/%3E%3Cpath d='M32 17v26M19 30h26' stroke='%2300e0a3' stroke-width='3'/%3E%3Cpath d='M22 52h20' stroke='%23ffd166' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --navy:#0a1a30;
+  --navy2:#0f2644;
+  --ink:#e8eef6;
+  --ink-dim:#9fb2c8;
+  --mint:#00e0a3;
+  --amber:#ffd166;
+  --line:rgba(255,255,255,.1);
+  --card:#0e2138;
+  --radius:14px;
+  --serif:"Georgia","Songti SC",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;scroll-padding-top:132px;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--navy);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+.wrap{width:min(1200px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+
+/* ===== 吸顶容器 ===== */
+.sticky-top{position:sticky;top:0;z-index:100;}
+
+/* ===== 公告条 ===== */
+.notice-bar{
+  background:linear-gradient(90deg,#00e0a3,#22b8a0 55%,#0f2644);
+  color:#04202a;font-size:13.5px;font-weight:600;
+  padding:8px 0;
+}
+.notice-inner{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+.notice-tag{
+  background:#04202a;color:#00e0a3;border-radius:4px;
+  font-size:11px;padding:2px 8px;letter-spacing:.12em;font-weight:700;flex:none;
+}
+.notice-list{display:flex;gap:22px;flex-wrap:wrap;overflow:hidden;}
+.notice-list span{white-space:nowrap;}
+.notice-list em{font-style:normal;opacity:.72;font-weight:500;}
+.notice-more{margin-left:auto;font-size:12.5px;text-decoration:underline;flex:none;}
+
+/* ===== 页头 ===== */
+.site-header{background:rgba(10,26,48,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
+.header-inner{display:flex;align-items:center;gap:26px;padding:14px 0;}
+.brand{display:flex;align-items:center;gap:11px;flex:none;}
+.brand-mark{
+  width:42px;height:42px;border-radius:11px;background:linear-gradient(145deg,#12395f,#0a1a30);
+  border:1px solid rgba(0,224,163,.45);display:grid;place-items:center;
+  font-size:20px;font-weight:800;color:var(--mint);letter-spacing:-1px;
+}
+.brand-text b{display:block;font-size:17px;letter-spacing:.06em;line-height:1.2;}
+.brand-text small{display:block;font-size:10.5px;color:var(--ink-dim);letter-spacing:.28em;}
+.main-nav{display:flex;gap:4px;margin-left:8px;flex-wrap:wrap;}
+.main-nav a{
+  padding:7px 13px;border-radius:8px;font-size:14.5px;color:var(--ink-dim);transition:.2s;
+}
+.main-nav a:hover,.main-nav a.active{color:var(--mint);background:rgba(0,224,163,.09);}
+.header-tools{display:flex;align-items:center;gap:10px;margin-left:auto;flex:none;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:186px;background:rgba(255,255,255,.06);border:1px solid var(--line);
+  border-radius:9px;padding:8px 34px 8px 12px;color:var(--ink);font-size:13.5px;outline:none;transition:.25s;
+}
+.search-box input:focus{width:228px;border-color:var(--mint);background:rgba(0,224,163,.07);}
+.search-box button{position:absolute;right:8px;font-size:14px;color:var(--ink-dim);}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;border-radius:9px;
+  padding:9px 18px;font-size:14px;font-weight:600;transition:.22s;white-space:nowrap;
+}
+.btn-primary{background:var(--mint);color:#062318;}
+.btn-primary:hover{background:#3cf0bc;transform:translateY(-1px);}
+.btn-ghost{border:1px solid rgba(0,224,163,.4);color:var(--mint);}
+.btn-ghost:hover{background:rgba(0,224,163,.12);}
+.burger{display:none;font-size:22px;color:var(--ink);padding:4px 8px;}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:var(--navy2);}
+.mobile-nav.open{display:block;}
+.mobile-nav a{display:block;padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.05);font-size:15px;color:var(--ink-dim);}
+.mobile-nav a:hover{color:var(--mint);}
+
+/* ===== 首屏 4:6 ===== */
+.hero{padding:56px 0 64px;position:relative;overflow:hidden;}
+.hero::before{
+  content:"";position:absolute;right:-140px;top:-120px;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(0,224,163,.16),transparent 68%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:4fr 6fr;gap:48px;align-items:center;}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.18em;
+  color:var(--mint);border:1px solid rgba(0,224,163,.35);border-radius:100px;padding:5px 15px;margin-bottom:22px;
+}
+.hero-kicker i{width:7px;height:7px;border-radius:50%;background:var(--mint);display:block;animation:pulse 1.8s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.4;transform:scale(.75);}}
+h1{font-size:clamp(30px,3.6vw,46px);line-height:1.22;letter-spacing:.01em;font-weight:800;}
+h1 .hl{color:var(--mint);}
+h1 .sub-line{display:block;font-size:clamp(15px,1.5vw,19px);font-weight:500;color:var(--ink-dim);margin-top:14px;letter-spacing:.04em;}
+.hero-desc{color:var(--ink-dim);font-size:15.5px;margin:24px 0 28px;max-width:38em;}
+.hero-desc strong{color:var(--ink);font-weight:600;}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:34px;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;border-top:1px solid var(--line);padding-top:22px;}
+.hero-stats b{display:block;font-size:clamp(20px,2vw,26px);color:var(--mint);font-variant-numeric:tabular-nums;letter-spacing:.02em;}
+.hero-stats span{font-size:12px;color:var(--ink-dim);letter-spacing:.06em;}
+.hero-visual{position:relative;border-radius:20px;overflow:hidden;border:1px solid rgba(0,224,163,.22);box-shadow:0 30px 70px -28px rgba(0,0,0,.9);}
+.hero-visual figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:44px 22px 18px;
+  background:linear-gradient(to top,rgba(5,14,26,.94),transparent);
+  display:flex;justify-content:space-between;align-items:flex-end;gap:14px;font-size:12.5px;
+}
+.live-badge{background:#ff3b57;color:#fff;font-size:11px;font-weight:700;padding:3px 9px;border-radius:4px;letter-spacing:.1em;}
+.hero-visual .cap-t{max-width:70%;}
+.hero-visual .cap-t b{display:block;font-size:15px;}
+.hero-visual .cap-t span{color:var(--ink-dim);font-size:12px;}
+
+/* ===== 通用 section ===== */
+section{padding:60px 0;position:relative;}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:34px;flex-wrap:wrap;}
+.sec-head h2{font-size:clamp(22px,2.4vw,29px);letter-spacing:.01em;line-height:1.3;}
+.sec-head h2::before{content:"";display:inline-block;width:9px;height:9px;background:var(--mint);border-radius:2px;margin-right:12px;transform:translateY(-4px);}
+.sec-head p{color:var(--ink-dim);font-size:14px;margin-top:7px;max-width:52em;}
+.sec-link{font-size:13.5px;color:var(--mint);border-bottom:1px dashed rgba(0,224,163,.5);padding-bottom:2px;}
+.alt-bg{background:var(--navy2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* 焦点区 */
+.focus-grid{display:grid;grid-template-columns:5fr 7fr;gap:30px;align-items:start;}
+.focus-main{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--card);}
+.focus-main figure{aspect-ratio:16/9;overflow:hidden;}
+.focus-main-body{padding:20px 22px 22px;}
+.tag-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;}
+.tag{
+  font-size:11.5px;padding:2px 9px;border-radius:5px;background:rgba(0,224,163,.12);
+  color:var(--mint);border:1px solid rgba(0,224,163,.24);letter-spacing:.04em;
+}
+.tag.amber{background:rgba(255,209,102,.12);color:var(--amber);border-color:rgba(255,209,102,.28);}
+.focus-main h3{font-size:20px;line-height:1.45;margin-bottom:10px;}
+.focus-main p{font-size:14.5px;color:var(--ink-dim);}
+.meta-line{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-dim);margin-top:14px;border-top:1px dashed var(--line);padding-top:14px;}
+.focus-list{display:grid;gap:16px;}
+.focus-item{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;transition:.22s;
+}
+.focus-item:hover{border-color:rgba(0,224,163,.45);transform:translateX(4px);}
+.focus-idx{font-family:var(--serif);font-size:26px;color:rgba(0,224,163,.5);line-height:1;width:38px;flex:none;font-weight:700;}
+.focus-item h3{font-size:15.5px;line-height:1.5;margin-bottom:5px;}
+.focus-item p{font-size:13px;color:var(--ink-dim);}
+.focus-item .meta-line{margin-top:9px;padding-top:9px;font-size:12px;}
+
+/* 视频条目 */
+.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+.v-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.24s;
+}
+.v-card:hover{transform:translateY(-5px);border-color:rgba(0,224,163,.4);box-shadow:0 22px 44px -26px rgba(0,0,0,.95);}
+.v-card figure{position:relative;aspect-ratio:16/9;overflow:hidden;}
+.v-card figure .play{
+  position:absolute;inset:0;display:grid;place-items:center;background:rgba(4,12,22,.18);opacity:0;transition:.22s;
+}
+.v-card:hover figure .play{opacity:1;}
+.play i{
+  width:46px;height:46px;border-radius:50%;background:rgba(0,224,163,.92);display:grid;place-items:center;
+}
+.play i::after{content:"";width:0;height:0;border-left:13px solid #04231b;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px;}
+.v-body{padding:16px 17px 17px;display:flex;flex-direction:column;flex:1;}
+.v-body h3{font-size:15.5px;line-height:1.5;margin-bottom:7px;}
+.v-body p{font-size:13px;color:var(--ink-dim);flex:1;}
+.v-foot{display:flex;align-items:center;gap:12px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--ink-dim);flex-wrap:wrap;}
+.act{display:inline-flex;align-items:center;gap:5px;transition:.18s;font-size:12px;}
+.act:hover{color:var(--mint);}
+.act.on{color:var(--mint);}
+.act.on .heart{color:#ff5f7a;}
+.v-foot .push{margin-left:auto;display:flex;gap:12px;}
+
+/* 解析长文 */
+.article-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3fr);gap:40px;align-items:start;}
+.article-body h3{font-size:17.5px;color:var(--mint);margin:26px 0 10px;}
+.article-body h3:first-child{margin-top:0;}
+.article-body p{font-size:15px;color:#c7d5e5;margin-bottom:13px;}
+.article-body p strong{color:#fff;font-weight:600;}
+.aside-card{
+  background:rgba(0,224,163,.06);border:1px solid rgba(0,224,163,.2);
+  border-radius:var(--radius);padding:22px;position:sticky;top:150px;
+}
+.aside-card h3{font-size:15px;margin-bottom:14px;color:var(--amber);letter-spacing:.04em;}
+.aside-card ul{list-style:none;display:grid;gap:11px;}
+.aside-card li{font-size:13.5px;color:var(--ink-dim);padding-left:16px;position:relative;}
+.aside-card li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;background:var(--mint);border-radius:1px;}
+
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;}
+.topic{
+  background:linear-gradient(160deg,rgba(0,224,163,.07),rgba(15,38,68,.5));
+  border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:.24s;
+}
+.topic:hover{border-color:rgba(0,224,163,.42);}
+.topic-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:12px;}
+.topic h3{font-size:18px;line-height:1.4;}
+.status{font-size:11.5px;padding:3px 10px;border-radius:100px;white-space:nowrap;flex:none;}
+.status.live{background:rgba(255,59,87,.16);color:#ff7d92;border:1px solid rgba(255,59,87,.3);}
+.status.ing{background:rgba(0,224,163,.14);color:var(--mint);border:1px solid rgba(0,224,163,.3);}
+.status.plan{background:rgba(255,209,102,.12);color:var(--amber);border:1px solid rgba(255,209,102,.3);}
+.topic>p{font-size:13.5px;color:var(--ink-dim);margin-bottom:16px;}
+.topic ul{list-style:none;display:grid;gap:9px;border-top:1px dashed var(--line);padding-top:15px;}
+.topic li{font-size:13.5px;display:flex;gap:9px;color:#b9c9db;}
+.topic li::before{content:"›";color:var(--mint);font-weight:700;flex:none;}
+
+/* 作者双列 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+.author-card{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:.24s;
+}
+.author-card:hover{border-color:rgba(0,224,163,.4);}
+.avatar{
+  width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+  font-size:20px;font-weight:700;flex:none;color:#04231b;letter-spacing:-.02em;
+}
+.a1{background:linear-gradient(140deg,#00e0a3,#7af5d4);}
+.a2{background:linear-gradient(140deg,#ffd166,#ffe6a8);}
+.a3{background:linear-gradient(140deg,#7db3ff,#c4dcff);}
+.a4{background:linear-gradient(140deg,#ff9db0,#ffd0d9);}
+.a5{background:linear-gradient(140deg,#b9a3ff,#ddd4ff);}
+.a6{background:linear-gradient(140deg,#9be08a,#d6f3cd);}
+.author-card h3{font-size:16px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;}
+.author-card h3 small{font-size:11px;color:var(--ink-dim);font-weight:400;border:1px solid var(--line);padding:1px 7px;border-radius:4px;}
+.author-field{font-size:12.5px;color:var(--mint);margin:4px 0 9px;letter-spacing:.05em;}
+.author-card p{font-size:13.5px;color:var(--ink-dim);}
+.author-nums{display:flex;gap:18px;margin-top:12px;font-size:12px;color:var(--ink-dim);border-top:1px dashed var(--line);padding-top:11px;}
+.author-nums b{color:var(--ink);font-weight:600;}
+
+/* 榜单 / 评价 */
+.rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+.rank-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;}
+.rank-card>h3{font-size:15px;letter-spacing:.06em;color:var(--amber);margin-bottom:16px;display:flex;align-items:center;gap:8px;}
+.rank-card>h3 span{font-size:11px;color:var(--ink-dim);letter-spacing:0;font-weight:400;}
+.rank-list{list-style:none;display:grid;gap:12px;}
+.rank-list li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:baseline;font-size:13.5px;}
+.rank-list b{font-family:var(--serif);color:rgba(0,224,163,.65);font-size:15px;}
+.rank-list em{font-style:normal;color:var(--ink-dim);font-size:12px;font-variant-numeric:tabular-nums;}
+
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+.cmt{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;transition:.22s;}
+.cmt:hover{border-color:rgba(0,224,163,.34);}
+.cmt-top{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.mini-av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;color:#04231b;flex:none;}
+.cmt-top b{font-size:13.5px;font-weight:600;}
+.cmt-top span{font-size:11.5px;color:var(--ink-dim);margin-left:auto;}
+.cmt p{font-size:13.5px;color:#c3d2e2;line-height:1.7;}
+.cmt .stars{color:var(--amber);font-size:12px;letter-spacing:2px;margin-top:9px;}
+.cmt .stars small{color:var(--ink-dim);letter-spacing:0;margin-left:6px;}
+
+/* 动态 & 合作 & FAQ */
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:start;}
+.news-list{list-style:none;display:grid;gap:0;}
+.news-list li{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:baseline;}
+.news-list time{font-size:12px;color:var(--mint);font-variant-numeric:tabular-nums;flex:none;letter-spacing:.03em;}
+.news-list b{display:block;font-size:14.5px;font-weight:600;margin-bottom:4px;}
+.news-list p{font-size:13px;color:var(--ink-dim);}
+.partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:6px;}
+.partner{
+  border:1px dashed rgba(255,255,255,.16);border-radius:10px;padding:16px 14px;
+  font-size:13.5px;color:var(--ink-dim);display:flex;align-items:center;gap:10px;transition:.22s;
+}
+.partner:hover{border-color:rgba(0,224,163,.42);color:var(--ink);}
+.partner i{width:8px;height:8px;background:var(--mint);border-radius:2px;flex:none;transform:rotate(45deg);}
+.faq details{
+  border:1px solid var(--line);border-radius:11px;background:var(--card);
+  padding:0 18px;margin-bottom:11px;transition:.2s;
+}
+.faq details[open]{border-color:rgba(0,224,163,.4);background:rgba(0,224,163,.05);}
+.faq summary{
+  cursor:pointer;font-size:14.5px;font-weight:600;padding:15px 0;list-style:none;
+  display:flex;align-items:center;gap:11px;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::before{content:"+";color:var(--mint);font-size:17px;font-weight:700;flex:none;width:14px;}
+.faq details[open] summary::before{content:"–";}
+.faq details p{font-size:13.5px;color:var(--ink-dim);padding:0 0 16px 25px;line-height:1.75;}
+
+/* 投稿 CTA */
+.submit-band{
+  background:linear-gradient(115deg,#0f2644,#123a5e 60%,#0a2c33);
+  border:1px solid rgba(0,224,163,.26);border-radius:18px;padding:38px;margin:0 auto;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:26px;align-items:center;
+}
+.submit-band h2{font-size:clamp(20px,2.2vw,26px);margin-bottom:10px;}
+.submit-band p{font-size:14px;color:var(--ink-dim);max-width:46em;}
+.submit-actions{display:flex;gap:12px;flex-wrap:wrap;}
+
+/* 页脚 */
+.site-footer{background:#071324;border-top:1px solid var(--line);padding:52px 0 0;}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:34px;padding-bottom:38px;}
+.foot-brand p{font-size:13px;color:var(--ink-dim);margin-top:14px;max-width:34em;}
+.foot-col h4{font-size:13px;color:var(--ink);letter-spacing:.1em;margin-bottom:14px;}
+.foot-col a{display:block;font-size:13px;color:var(--ink-dim);padding:5px 0;transition:.18s;}
+.foot-col a:hover{color:var(--mint);}
+.foot-bottom{
+  border-top:1px solid var(--line);padding:20px 0 30px;display:flex;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-dim);
+}
+.foot-bottom span{letter-spacing:.02em;}
+
+/* Toast / 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:44px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#04231b;border:1px solid var(--mint);color:var(--mint);font-size:13.5px;
+  padding:11px 22px;border-radius:100px;z-index:400;transition:.3s;box-shadow:0 12px 30px rgba(0,0,0,.5);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(3,10,19,.78);backdrop-filter:blur(4px);
+  z-index:300;display:none;place-items:center;padding:22px;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:var(--card);border:1px solid rgba(0,224,163,.32);border-radius:16px;
+  width:min(480px,100%);padding:28px;position:relative;max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:18px;margin-bottom:14px;color:var(--mint);}
+.modal p{font-size:14px;color:var(--ink-dim);margin-bottom:10px;}
+.modal .close{position:absolute;right:16px;top:13px;font-size:21px;color:var(--ink-dim);line-height:1;}
+.modal .close:hover{color:var(--mint);}
+.modal input,.modal textarea{
+  width:100%;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:9px;
+  padding:10px 12px;color:var(--ink);font-size:14px;margin-bottom:13px;outline:none;font-family:inherit;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--mint);}
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:12px;
+  background:rgba(0,224,163,.16);border:1px solid rgba(0,224,163,.42);color:var(--mint);
+  font-size:18px;display:grid;place-items:center;z-index:200;opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:rgba(0,224,163,.3);}
+
+section[id],div[id]{scroll-margin-top:132px;}
+
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:32px;}
+  .focus-grid,.article-grid,.topic-grid,.two-col{grid-template-columns:1fr;}
+  .video-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .author-grid{grid-template-columns:1fr;}
+  .rank-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .aside-card{position:static;}
+  .submit-band{grid-template-columns:1fr;padding:28px;}
+}
+@media(max-width:760px){
+  html{scroll-padding-top:168px;}
+  .main-nav,.header-tools .btn-ghost{display:none;}
+  .burger{display:block;}
+  .search-box input{width:132px;}
+  .search-box input:focus{width:150px;}
+  .header-inner{gap:12px;flex-wrap:wrap;}
+  .video-grid,.comment-grid{grid-template-columns:1fr;}
+  .notice-list{gap:14px;}
+  .notice-list span:nth-child(n+2){display:none;}
+  .hero{padding:38px 0 46px;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  section{padding:42px 0;}
+  .partner-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .submit-actions .btn{width:100%;justify-content:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头 -->
+<div class="sticky-top">
+  <div class="notice-bar">
+    <div class="wrap notice-inner">
+      <span class="notice-tag">官方发布</span>
+      <div class="notice-list">
+        <span><em>11-27</em> 冬季联赛专题页上线，8 支球队直播信号全量接入</span>
+        <span><em>11-26</em> 「赛事第二现场」原创节目第 12 期开播</span>
+        <span><em>11-25</em> 创作者招募计划开放报名，投稿通道已开启</span>
+      </div>
+      <a class="notice-more" href="#news">更多更新</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="企鹅体育官方网站首页">
+        <span class="brand-mark">Q</span>
+        <span class="brand-text"><b>企鹅体育</b><small>SPORTS MEDIA</small></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#focus" class="active">焦点</a>
+        <a href="#videos">赛事视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#rank">榜单</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="header-tools">
+        <div class="search-box">
+          <label class="sr-only" for="siteSearch">站内搜索</label>
+          <input id="siteSearch" type="search" placeholder="搜索赛事、创作者" autocomplete="off">
+          <button id="searchBtn" aria-label="搜索">⌕</button>
+        </div>
+        <button class="btn btn-ghost" id="submitBtn">投稿报名</button>
+        <button class="burger" id="burger" aria-label="打开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-nav wrap" id="mobileNav">
+      <a href="#focus">焦点内容</a>
+      <a href="#videos">赛事视频</a>
+      <a href="#topics">专题企划</a>
+      <a href="#authors">创作者矩阵</a>
+      <a href="#rank">数据榜单</a>
+      <a href="#comments">用户评价</a>
+      <a href="#news">企业动态</a>
+      <a href="#faq">常见问题</a>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+<!-- S2 品牌首屏 -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-kicker"><i></i>企鹅体育 · 官方网站</span>
+      <h1><span class="hl">企鹅体育</span>直播在线观看平台
+        <span class="sub-line">把每一场比赛，看到细节里</span>
+      </h1>
+      <p class="hero-desc">
+        企鹅体育是专注<strong>体育直播在线观看</strong>与赛事视频内容的品牌平台。我们以原创节目、专业解说与高清信号为核心，连接赛事现场与屏幕前的你，让篮球、足球、电竞、综合体育的每一次对抗都有完整的叙事与温度。
+      </p>
+      <div class="hero-btns">
+        <button class="btn btn-primary" id="watchBtn">▶ 进入直播大厅</button>
+        <a class="btn btn-ghost" href="#videos">浏览精品内容</a>
+      </div>
+      <div class="hero-stats">
+        <div><b data-count="1860">0</b><span>累计赛事节目</span></div>
+        <div><b data-count="42">0</b><span>签约创作者（位）</span></div>
+        <div><b data-count="360">0</b><span>年度直播场次（千）</span></div>
+      </div>
+    </div>
+    <figure class="hero-visual">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 640'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23153a5e'/%3E%3Cstop offset='.55' stop-color='%230b2340'/%3E%3Cstop offset='1' stop-color='%23061a2e'/%3E%3C/linearGradient%3E%3CradialGradient id='gl' cx='.5' cy='.4' r='.6'%3E%3Cstop offset='0' stop-color='%2300e0a3' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%2300e0a3' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='900' height='640' fill='url(%23bg)'/%3E%3Crect width='900' height='640' fill='url(%23gl)'/%3E%3Cg opacity='.18' stroke='%2300e0a3' stroke-width='1'%3E%3Cpath d='M0 470 L900 300'/%3E%3Cpath d='M0 560 L900 390'/%3E%3Cpath d='M0 380 L900 210'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='450' cy='300' r='128' fill='none' stroke='%2300e0a3' stroke-width='5' opacity='.85'/%3E%3Ccircle cx='450' cy='300' r='96' fill='none' stroke='%2300e0a3' stroke-width='2' opacity='.4' stroke-dasharray='8 10'/%3E%3Cpath d='M450 172 L450 300 L560 300' stroke='%23ffd166' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='450' cy='300' r='9' fill='%23ffd166'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.7'%3E%3Crect x='620' y='150' width='140' height='9' rx='4'/%3E%3Crect x='620' y='176' width='96' height='9' rx='4'/%3E%3Crect x='620' y='202' width='118' height='9' rx='4'/%3E%3C/g%3E%3Cg fill='%2300e0a3' opacity='.55'%3E%3Crect x='150' y='470' width='64' height='10' rx='5'/%3E%3Crect x='150' y='492' width='108' height='10' rx='5'/%3E%3Crect x='150' y='514' width='84' height='10' rx='5'/%3E%3C/g%3E%3Cg stroke='%23ffd166' stroke-width='3' opacity='.55' fill='none'%3E%3Cpath d='M700 430 l44 30 l-44 30'/%3E%3Cpath d='M60 240 l40 28 l-40 28'/%3E%3C/g%3E%3C/svg%3E"
+        alt="企鹅体育直播在线观看平台首屏主视觉：深蓝色赛事实时数据与赛事计时环形界面" width="900" height="640" loading="eager">
+      <figcaption>
+        <div class="cap-t">
+          <span class="live-badge">LIVE</span>
+          <b>冬冠杯 半决赛 · 第三节 06:42</b>
+          <span>多机位信号 · 专业解说 · 高清回放</span>
+        </div>
+        <span style="color:var(--mint);font-size:12px;letter-spacing:.1em;">16 : 9 4K</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- S3 焦点内容 -->
+<section id="focus">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>焦点推荐 · 企鹅体育精品内容</h2>
+        <p>编辑部每日挑选值得完整看完的赛事与原创节目，直播信号、复盘解析与人物故事在这里同步更新。</p>
+      </div>
+      <a class="sec-link" href="#videos">查看全部内容</a>
+    </div>
+    <div class="focus-grid">
+      <article class="focus-main">
+        <figure>
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230c2c47'/%3E%3Cstop offset='1' stop-color='%23103f5c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23a)'/%3E%3Cg stroke='%2300e0a3' fill='none' stroke-width='3' opacity='.8'%3E%3Crect x='120' y='120' width='360' height='210' rx='10'/%3E%3Cpath d='M300 120 V330'/%3E%3Ccircle cx='300' cy='225' r='52'/%3E%3C/g%3E%3Cg fill='%23ffd166' opacity='.9'%3E%3Ccircle cx='560' cy='150' r='16'/%3E%3Ccircle cx='600' cy='220' r='10'/%3E%3Ccircle cx='580' cy='300' r='22'/%3E%3C/g%3E%3Cg stroke='%23ffffff' opacity='.35' stroke-width='2'%3E%3Cpath d='M520 90 L700 90'/%3E%3Cpath d='M520 110 L650 110'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.55'%3E%3Crect x='120' y='370' width='180' height='10' rx='5'/%3E%3Crect x='320' y='370' width='90' height='10' rx='5'/%3E%3C/g%3E%3C/svg%3E"
+            alt="冬冠杯半决赛赛场俯视机位画面，中线与三分弧线构图" width="800" height="450">
+        </figure>
+        <div class="focus-main-body">
+          <div class="tag-row"><span class="tag">直播回看</span><span class="tag amber">冬冠杯</span><span class="tag">篮球</span></div>
+          <h3>冬冠杯半决赛全场回看：最后两分钟的三次换防，决定了比赛走向</h3>
+          <p>全场 48 分钟的多机位信号完整保留，重点标注第三节的战术调整与末节关键回合。解说团队在暂停时段补充了防守轮转的逐帧拆解，适合想认真看懂比赛的观众。</p>
+          <div class="meta-line">
+            <span>企鹅体育赛事中心</span><span>12.6 万次观看</span><span>更新时间 11-27</span>
+          </div>
+          <div class="meta-line" style="border-top:none;padding-top:8px;">
+            <button class="act" data-like><span class="heart">♥</span> <span class="n">3284</span></button>
+            <button class="act" data-fav><span class="heart">♡</span> 收藏</button>
+            <button class="act" data-share>↗ 分享</button>
+          </div>
+        </div>
+      </article>
+      <div class="focus-list">
+        <article class="focus-item">
+          <div class="focus-idx">01</div>
+          <div>
+            <div class="tag-row"><span class="tag">人物访谈</span><span class="tag amber">原创</span></div>
+            <h3>从野球场到职业替补席：一位后卫的六年成长记录</h3>
+            <p>我们跟拍了他 180 天。训练馆的灯、护膝的味道、凌晨的加练，都在镜头里留了下来。</p>
+            <div class="meta-line"><span>创作者 陈野</span><span>4.1 万次观看</span></div>
+          </div>
+        </article>
+        <article class="focus-item">
+          <div class="focus-idx">02</div>
+          <div>
+            <div class="tag-row"><span class="tag">赛事解说</span><span class="tag">足球</span></div>
+            <h3>冬季联赛第 9 轮：高位压迫下的三次转移，解说室逐帧复盘</h3>
+            <p>用 12 张战术板还原中场三角的位移路径，中场休息期间的变阵是全场胜负的分水岭。</p>
+            <div class="meta-line"><span>创作者 老杨看球</span><span>3.7 万次观看</span></div>
+          </div>
+        </article>
+        <article class="focus-item">
+          <div class="focus-idx">03</div>
+          <div>
+            <div class="tag-row"><span class="tag">电竞</span><span class="tag amber">直播中</span></div>
+            <h3>城市对抗赛第八周：决胜局的经济曲线图与开团时机选择</h3>
+            <p>第三方数据同步呈现，屏幕上每一次资源交换都能对应到具体的时间节点与站位判断。</p>
+            <div class="meta-line"><span>创作者 林一末</span><span>5.3 万次观看</span></div>
+          </div>
+        </article>
+        <article class="focus-item">
+          <div class="focus-idx">04</div>
+          <div>
+            <div class="tag-row"><span class="tag">综合体育</span><span class="tag">户外</span></div>
+            <h3>越野赛终点线的十二个瞬间：有人冲线，有人被搀着走完</h3>
+            <p>这不是成绩榜，是关于体能与意志的记录。我们在终点守了 6 个小时，拍完最后一盏灯熄灭。</p>
+            <div class="meta-line"><span>创作者 苏禾</span><span>2.8 万次观看</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 视频流 -->
+<section id="videos" class="alt-bg">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>赛事视频 · 高清在线观看</h2>
+        <p>按项目分类的持续更新栏目，直播、回看、精剪与战术解析在同一处归档，方便反复观看与收藏。</p>
+      </div>
+      <a class="sec-link" href="#topics">进入专题页</a>
+    </div>
+    <div class="video-grid">
+      <article class="v-card">
+        <figure>
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%2312334f'/%3E%3Ccircle cx='320' cy='180' r='86' fill='none' stroke='%2300e0a3' stroke-width='4' opacity='.75'/%3E%3Cpath d='M320 96 V264 M236 180 H404' stroke='%2300e0a3' stroke-width='3' opacity='.5'/%3E%3Ccircle cx='320' cy='180' r='20' fill='%23ffd166'/%3E%3Cg fill='%23ffffff' opacity='.28'%3E%3Crect x='60' y='300' width='120' height='8' rx='4'/%3E%3Crect x='460' y='300' width='120' height='8' rx='4'/%3E%3C/g%3E%3C/svg%3E"
+            alt="篮球直播画面：中圈跳球对抗与场地线条" width="640" height="360">
+          <div class="play"><i></i></div>
+        </figure>
+        <div class="v-body">
+          <div class="tag-row"><span class="tag">篮球</span><span class="tag amber">高清</span></div>
+          <h3>开局 90 秒 · 全场上半场战术总览与球员站位拆解</h3>
+          <p>用动态标注把高位挡拆的每一次落位都讲清楚，适合刚入门想看懂战术的观众。</p>
+          <div class="v-foot">
+            <span>李慕之</span><span>·</span><span>8.2 万</span>
+            <div class="push">
+              <button class="act" data-like><span class="heart">♥</span> <span class="n">2140</span></button>
+              <button class="act" data-fav><span class="heart">♡</span></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="v-card">
+        <figure>
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23183029'/%3E%3Cg stroke='%23ffffff' stroke-width='2' opacity='.22'%3E%3Cpath d='M60 300 H580'/%3E%3Cpath d='M320 60 V300'/%3E%3Ccircle cx='320' cy='300' r='90' fill='none'/%3E%3C/g%3E%3Cg fill='%2300e0a3'%3E%3Ccircle cx='220' cy='220' r='10'/%3E%3Ccircle cx='290' cy='170' r='10'/%3E%3Ccircle cx='380' cy='190' r='10'/%3E%3Ccircle cx='440' cy='240' r='10'/%3E%3C/g%3E%3Cpath d='M220 220 L290 170 L380 190 L440 240' stroke='%23ffd166' stroke-width='3' fill='none' stroke-dasharray='7 7'/%3E%3C/svg%3E"
+            alt="足球战术板示意图：传球路线与球员跑位节点" width="640" height="360">
+          <div class="play"><i></i></div>
+        </figure>
+        <div class="v-body">
+          <div class="tag-row"><span class="tag">足球</span><span class="tag">复盘</span></div>
+          <h3>中场三角为什么被切断：三条传球路线逐帧讲解</h3>
+          <p>结合热区图与传球成功率数据，还原对手如何用一次站位调整赢下中场。</p>
+          <div class="v-foot">
+            <span>老杨看球</span><span>·</span><span>6.4 万</span>
+            <div class="push">
+              <button class="act" data-like><span class="heart">♥</span> <span class="n">1876</span></button>
+              <button class="act" data-fav><span class="heart">♡</span></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="v-card">
+        <figure>
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23191f3a'/%3E%3Cg stroke='%23b9a3ff' stroke-width='3' fill='none' opacity='.8'%3E%3Cpath d='M80 300 L160 250 L240 270 L320 190 L400 210 L480 130 L560 150'/%3E%3C/g%3E%3Cg fill='%23ffd166'%3E%3Ccircle cx='160' cy='250' r='6'/%3E%3Ccircle cx='320' cy='190' r='6'/%3E%3Ccircle cx='480' cy='130' r='6'/%3E%3C/g%3E%3Cg fill='%2300e0a3' opacity='.5'%3E%3Crect x='80' y='60' width='70' height='8' rx='4'/%3E%3Crect x='80' y='80' width='110' height='8' rx='4'/%3E%3C/g%3E%3C/svg%3E"
+            alt="电竞比赛经济曲线示意图：局势波动折线与关键节点" width="640" height="360">
+          <div class="play"><i></i></div>
+        </figure>
+        <div class="v-body">
+          <div class="tag-row"><span class="tag">电竞</span><span class="tag amber">数据</span></div>
+          <h3>经济落后 6k 如何翻盘：资源置换的三个决策瞬间</h3>
+          <p>把每一波团战前的信息差量化呈现，看完你会更明白「视野就是经济」。</p>
+          <div class="v-foot">
+            <span>林一末</span><span>·</span><span>9.1 万</span>
+            <div class="push">
+              <button class="act" data-like><span class="heart">♥</span> <span class="n">3302</span></button>
+              <button class="act" data-fav><span class="heart">♡</span></button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="focus-list" style="margin-top:26px;">
+      <article class="focus-item">
+        <div class="focus-idx">05</div>
+        <div>
+          <div class="tag-row"><span class="tag">综合体育</span><span class="tag">实用技巧</span></div>
+          <h3>跑步姿态的三处细节：落地角度、摆臂幅度与呼吸节奏</h3>
+          <p>面向普通跑者的入门讲解，用慢镜头对照组说明为什么「轻松跑」也需要技术动作。</p>
+          <div class="meta-line"><span>苏禾 · 3.2 万次观看</span><span>收藏 1420</span></div>
+        </div>
+      </article>
+      <article class="focus-item">
+        <div class="focus-idx">06</div>
+        <div>
+          <div class="tag-row"><span class="tag">创作幕后</span><span class="tag amber">原创节目</span></div>
+          <h3>一场直播是怎么被做出来的：导播车里的 8 小时</h3>
+          <p>切像、慢放、字幕、回传，所有观众看不到的环节，这一次完整打开。</p>
+          <div class="meta-line"><span>企鹅体育内容团队 · 5.7 万次观看</span><span>收藏 2096</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 关键词解析长文 -->
+<section id="insight">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>深度解析 · 体育直播在线观看平台的品质标准</h2>
+        <p>从一个赛事信号到一次完整观看体验，中间隔着技术、内容与运营三层能力。</p>
+      </div>
+    </div>
+    <div class="article-grid">
+      <div class="article-body">
+        <h3>从「能看到」到「看得懂」：信号质量是底线</h3>
+        <p>一个体育直播在线观看平台最容易被忽视的部分，恰恰是最基础的部分：信号采集、编码传输与播放器稳定性。企鹅体育在这条链路上做了长期投入，多路信号并行采集、按网络状况动态切换码率、关键回合提供多机位回看，这些能力决定了观众在最后两分钟是否会被卡顿打断情绪。<strong>高清</strong>不只是分辨率数字，更意味着在快速横向运动的画面里，球员的号码、脚步的落点、球体的旋转都能被辨认清楚。</p>
+        <p>与此配套的是延迟控制。赛事类内容的特殊性在于它的时效性极强，比分的变化会直接影响观看动机。平台通过边缘节点分发与自适应缓冲策略，把直播延迟压到可接受区间，同时在回看场景下提供逐回合索引，让错过关键球的观众可以精准定位而不是拖拽进度条。这类体验上的细节，往往才是<strong>用户首选</strong>与否的真正分界线。</p>
+
+        <h3>内容生态：赛事之外，还需要讲述</h3>
+        <p>只提供直播信号的平台，用户会在比赛结束后立刻离开。真正形成社区粘性的，是围绕赛事生长出来的内容生态：赛前的前瞻分析、赛中的实时数据、赛后的复盘与人物故事。企鹅体育把这条链路拆成几类稳定的栏目，由签约创作者与官方内容团队共同生产。战术解析类节目面向硬核球迷，用战术板与逐帧慢放讲清楚一次防守轮转为什么成功；人物访谈类节目则把镜头对准替补席、训练馆、更衣室走廊，让<strong>真实</strong>的成长故事被看见。</p>
+        <p>在这个过程中，平台扮演的不只是播放器，更是<strong>创作者</strong>与观众的连接器。我们提供统一的素材授权、字幕工具与数据接口，让个人创作者不必拥有昂贵的制作设备，也能做出接近专业水准的节目。这种分工让内容生态保持多元：既有擅长数据可视化的理工型创作者，也有善于捕捉情绪的纪录片式作者，还有专攻规则科普的入门向导。</p>
+
+        <h3>社区与互动：让观看变成参与</h3>
+        <p>体育内容的魅力之一在于讨论。一场比赛的判罚、一次换人、一个战术选择，都足以引发长久的争论。因此企鹅体育把评论区、话题标签与投票机制作为平台的基础设施来建设，而不是附加功能。观众可以在时间轴上留下带时间戳的评论，回看时看到别人在同一个回合的即时反应；也可以参与官方发起的<strong>投票</strong>与<strong>挑战</strong>，例如预测下一轮对阵、评选本轮最佳防守回合。</p>
+        <p>社区氛围的维护同样重要。平台建立了内容审核与创作者信用体系，对恶意引战、人身攻击等行为有明确的处理路径，同时通过「理性讨论」标签鼓励有依据的观点表达。我们希望这个社区是<strong>包容</strong>的：新观众提问不会被嘲笑，老球迷的分析也有被认真倾听的空间。这种<strong>温暖</strong>并非刻意营造，而是长期规则与<strong>陪伴</strong>沉淀出的结果。</p>
+
+        <h3>品牌与技术：持续运营的长期主义</h3>
+        <p>作为一家持续运营的体育内容企业，企鹅体育在技术侧的投入并不止于播放。赛事实时数据接入、自动化精彩片段生成、内容标签体系与推荐分发，构成了平台背后的效率引擎。数据能力让运营团队能够在比赛结束后的极短时间内完成集锦剪辑与推送，也让每一位创作者的节目更容易被对味的观众看到。</p>
+        <p>在品牌层面，我们坚持<strong>原创</strong>与<strong>正版</strong>两条底线：所有赛事素材均来自正规授权渠道，原创节目带有清晰的制作署名。这既是对版权方的尊重，也是对观众的承诺。面向未来，平台将继续在垂直领域深耕，把赛事直播、战术解析、人物纪录与社区讨论四条线做得更扎实，让「企鹅体育」这四个字成为体育爱好者心里一个<strong>值得信赖</strong>的名字。</p>
+      </div>
+      <aside class="aside-card">
+        <h3>观看指南 · 快速上手</h3>
+        <ul>
+          <li>直播大厅按项目分类，支持按开赛时间排序。</li>
+          <li>回看内容提供逐回合索引，可跳转关键球。</li>
+          <li>收藏后可在「我的」中跨设备同步进度。</li>
+          <li>战术解析节目附带战术板图文，可下载参考。</li>
+          <li>投稿作品需为原创，审核周期约 3 个工作日。</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- S4 专题企划 -->
+<section id="topics" class="alt-bg">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>专题企划 · 品牌内容计划</h2>
+        <p>围绕赛事周期组织的系列企划，每个专题都是一个完整的观看路径，从入门到深入。</p>
+      </div>
+    </div>
+    <div class="topic-grid">
+      <article class="topic">
+        <div class="topic-top">
+          <h3>冬冠杯全程追踪</h3>
+          <span class="status live">直播中</span>
+        </div>
+        <p>从小组赛到总决赛，8 支球队的全部信号与赛后复盘集中归档，含战术板资料与球员数据卡。</p>
+        <ul>
+          <li>半决赛全场回看与逐帧战术拆解</li>
+          <li>四强球队攻防效率对照表</li>
+          <li>解说席圆桌：谁是最被低估的第六人</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <div class="topic-top">
+          <h3>第二现场 · 原创纪录栏目</h3>
+          <span class="status ing">更新至 12 期</span>
+        </div>
+        <p>镜头不追明星，追那些站在场边的人：队医、器材师、青训教练与看台上的老球迷。</p>
+        <ul>
+          <li>第 12 期：一支业余球队的第十二个赛季</li>
+          <li>第 11 期：更衣室走廊里的十分钟</li>
+          <li>第 10 期：他给球队修了九年球鞋</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <div class="topic-top">
+          <h3>新人创作者扶持计划</h3>
+          <span class="status plan">报名开放</span>
+        </div>
+        <p>面向体育内容创作者的长期扶持计划，提供素材授权、剪辑指导与首页推荐位，全年滚动招募。</p>
+        <ul>
+          <li>创作训练营：从选题到成片的完整流程</li>
+          <li>签约作者专属数据看板与流量扶持</li>
+          <li>季度优秀作品评选与线下交流</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <div class="topic-top">
+          <h3>看懂比赛 · 规则科普季</h3>
+          <span class="status ing">持续推进</span>
+        </div>
+        <p>为刚接触体育赛事的新观众准备的基础内容，用最短时间理解最常见争议判罚。</p>
+        <ul>
+          <li>三分钟讲清越位判定与干扰条件</li>
+          <li>篮球走步与收球的边界在哪里</li>
+          <li>电竞赛事暂停规则与重开机制</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S5 创作者矩阵 -->
+<section id="authors">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>创作者矩阵 · 平台内容生态</h2>
+        <p>每一位创作者都在自己的垂直领域持续深耕，作品风格各异，共同构成平台的内容厚度。</p>
+      </div>
+    </div>
+    <div class="author-grid">
+      <article class="author-card">
+        <div class="avatar a1">李</div>
+        <div>
+          <h3>李慕之 <small>官方签约</small></h3>
+          <div class="author-field">篮球战术分析 · 赛事解说</div>
+          <p>前校队控卫，做了五年战术视频。习惯从一次挡拆的角度讲整场比赛，把复杂的轮转拆成观众能跟着走的路径。他的节目里几乎没有废话，每一张战术板都能对应到具体回合。</p>
+          <div class="author-nums"><span>作品 <b>142</b></span><span>粉丝 <b>38.6 万</b></span></div>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar a2">杨</div>
+        <div>
+          <h3>老杨看球 <small>年度口碑</small></h3>
+          <div class="author-field">足球战术 · 联赛复盘</div>
+          <p>看球二十余年，长期跟踪冬夏季联赛。擅长用传球网络与热区图讲清中场失衡的原因，观点有棱角但尊重数据。他的复盘视频常被球迷称为「赛后第二堂战术课」。</p>
+          <div class="author-nums"><span>作品 <b>203</b></span><span>粉丝 <b>52.1 万</b></span></div>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar a3">林</div>
+        <div>
+          <h3>林一末 <small>数据派</small></h3>
+          <div class="author-field">电竞分析 · 数据可视化</div>
+          <p>工程背景出身，把比赛当作可量化的系统来研究。节目里常出现自制图表：资源曲线、团战分布、选手操作热区。他相信好的数据表达能让普通观众也看懂职业级决策。</p>
+          <div class="author-nums"><span>作品 <b>96</b></span><span>粉丝 <b>29.4 万</b></span></div>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar a4">苏</div>
+        <div>
+          <h3>苏禾 <small>纪录作者</small></h3>
+          <div class="author-field">耐力运动 · 户外记录</div>
+          <p>跑过十四场全马，习惯带着相机上赛道。她的镜头更关心终点线之后的画面：被搀扶的选手、蹲在路边喘气的人、以及守到最后的工作人员。作品温度很高，节奏很慢。</p>
+          <div class="author-nums"><span>作品 <b>74</b></span><span>粉丝 <b>21.3 万</b></span></div>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar a5">陈</div>
+        <div>
+          <h3>陈野 <small>人物访谈</small></h3>
+          <div class="author-field">运动员故事 · 深度访谈</div>
+          <p>记者出身，做过六年体育人物报道。他擅长坐在训练馆边上等，等到受访者愿意开口说真话。作品多为长片，单集时长常在二十分钟以上，却被观众反复看完。</p>
+          <div class="author-nums"><span>作品 <b>61</b></span><span>粉丝 <b>18.8 万</b></span></div>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar a6">周</div>
+        <div>
+          <h3>周遇 <small>新人推荐</small></h3>
+          <div class="author-field">规则科普 · 入门引导</div>
+          <p>做了两年规则科普，把晦涩的判罚条文翻译成三分钟能听懂的小视频。她的观众里有大量刚入门的年轻体育迷，评论区最常见的留言是「终于搞懂了」。</p>
+          <div class="author-nums"><span>作品 <b>118</b></span><span>粉丝 <b>26.5 万</b></span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S6 榜单 + 评价 -->
+<section id="rank" class="alt-bg">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>数据榜单 · 本周热度与口碑</h2>
+        <p>基于播放、收藏、完播与互动综合评价生成，每周一更新，供观众与创作者参考。</p>
+      </div>
+    </div>
+    <div class="rank-grid">
+      <div class="rank-card">
+        <h3>热度榜 <span>本周</span></h3>
+        <ol class="rank-list">
+          <li><b>1</b><span>冬冠杯半决赛全场回看</span><em>126.4k</em></li>
+          <li><b>2</b><span>经济落后 6k 如何翻盘</span><em>91.2k</em></li>
+          <li><b>3</b><span>高位压迫下的三次转移</span><em>64.8k</em></li>
+          <li><b>4</b><span>导播车里的 8 小时</span><em>57.1k</em></li>
+          <li><b>5</b><span>越野赛终点线的十二个瞬间</span><em>42.9k</em></li>
+        </ol>
+      </div>
+      <div class="rank-card">
+        <h3>新人榜 <span>30 天</span></h3>
+        <ol class="rank-list">
+          <li><b>1</b><span>周遇 · 规则科普</span><em>+8.2k</em></li>
+          <li><b>2</b><span>半场笔记 · 冷门联赛</span><em>+6.7k</em></li>
+          <li><b>3</b><span>看台第六排 · 球迷视角</span><em>+5.4k</em></li>
+          <li><b>4</b><span>梁一鸣 · 门将训练</span><em>+4.9k</em></li>
+          <li><b>5</b><span>小鹿跑步日记</span><em>+3.6k</em></li>
+        </ol>
+      </div>
+      <div class="rank-card">
+        <h3>口碑榜 <span>综合评分</span></h3>
+        <ol class="rank-list">
+          <li><b>1</b><span>第二现场 · 纪录栏目</span><em>9.6</em></li>
+          <li><b>2</b><span>陈野人物访谈长片</span><em>9.4</em></li>
+          <li><b>3</b><span>老杨看球赛后复盘</span><em>9.3</em></li>
+          <li><b>4</b><span>林一末数据可视化</span><em>9.1</em></li>
+          <li><b>5</b><span>苏禾耐力运动记录</span><em>9.0</em></li>
+        </ol>
+      </div>
+    </div>
+
+    <div id="comments" style="margin-top:46px;">
+      <div class="sec-head">
+        <div>
+          <h2>用户评价 · 来自观众的真实反馈</h2>
+          <p>他们从不同维度讲述了在这里观看体育赛事的体验。</p>
+        </div>
+      </div>
+      <div class="comment-grid">
+        <article class="cmt">
+          <div class="cmt-top"><span class="mini-av a1">看</span><b>看台第六排</b><span>11-26</span></div>
+          <p>回看的逐回合索引真的救了我，加班错过末节，点两下就跳到关键回合，比拖进度条舒服太多。</p>
+          <div class="stars">★★★★★ <small>播放体验</small></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="mini-av a2">半</span><b>半场笔记</b><span>11-25</span></div>
+          <p>战术解析的深度是留住我的原因。以前看球只看进球，现在会盯着无球跑动看，观赛层次完全不一样了。</p>
+          <div class="stars">★★★★★ <small>内容深度</small></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="mini-av a3">南</span><b>南风不燥</b><span>11-24</span></div>
+          <p>直播信号在高峰期偶尔会有一两秒缓冲，其他都挺好。客服反馈也比较及时，问题当天就有回应。</p>
+          <div class="stars">★★★★☆ <small>稳定性</small></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="mini-av a4">跑</span><b>跑步的老张</b><span>11-23</span></div>
+          <p>非球类项目的内容比我想象的多，越野跑的纪录片拍得很克制，没有刻意煽情，但看完眼睛有点酸。</p>
+          <div class="stars">★★★★★ <small>纪录内容</small></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="mini-av a5">新</span><b>新手小白</b><span>11-22</span></div>
+          <p>规则科普系列对我这种完全不懂的人很友好，三分钟一期，坐地铁就能看完，现在已经能跟朋友聊越位了。</p>
+          <div class="stars">★★★★★ <small>入门友好</small></div>
+        </article>
+        <article class="cmt">
+          <div class="cmt-top"><span class="mini-av a6">数</span><b>数据控阿哲</b><span>11-21</span></div>
+          <p>希望榜单能加上更细的数据维度，比如分项目的完播率。整体界面很干净，深色背景晚上看不刺眼。</p>
+          <div class="stars">★★★★☆ <small>功能建议</small></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S7 辅助区：动态 + 合作 + FAQ -->
+<section id="news">
+  <div class="wrap">
+    <div class="two-col">
+      <div>
+        <div class="sec-head" style="margin-bottom:22px;">
+          <div>
+            <h2>企业动态 · 平台更新日志</h2>
+            <p>关于赛事接入、产品迭代与创作者计划的官方发布。</p>
+          </div>
+        </div>
+        <ul class="news-list">
+          <li>
+            <time>11-27</time>
+            <div><b>冬季联赛专题页上线，8 支球队直播信号全量接入</b>
+            <p>新增多机位切换与逐回合索引，半决赛起开放 4K 信号，回看归档同步更新。</p></div>
+          </li>
+          <li>
+            <time>11-26</time>
+            <div><b>「第二现场」原创纪录栏目更新第 12 期</b>
+            <p>镜头跟随一支业余球队完整赛季，记录训练、伤病与赛前更衣室的真实状态。</p></div>
+          </li>
+          <li>
+            <time>11-24</time>
+            <div><b>创作者扶持计划开放报名，全年滚动招募</b>
+            <p>提供素材授权、剪辑指导与首页推荐位，季度评选优秀作品并给予制作支持。</p></div>
+          </li>
+          <li>
+            <time>11-21</time>
+            <div><b>播放器完成新一轮稳定性优化</b>
+            <p>弱网环境下的码率切换逻辑调整，高峰期卡顿率下降，回看加载速度同步提升。</p></div>
+          </li>
+        </ul>
+
+        <div class="sec-head" style="margin:38px 0 14px;">
+          <div><h2 style="font-size:20px;">合作品牌 · 赛事与媒体伙伴</h2></div>
+        </div>
+        <div class="partner-grid">
+          <div class="partner"><i></i>城市联赛组委会</div>
+          <div class="partner"><i></i>东岸体育中心</div>
+          <div class="partner"><i></i>青训发展基金会</div>
+          <div class="partner"><i></i>运动装备研究所</div>
+        </div>
+      </div>
+
+      <div id="faq">
+        <div class="sec-head" style="margin-bottom:22px;">
+          <div>
+            <h2>常见问题 · 观看与投稿</h2>
+            <p>关于直播、回看、账号与创作者计划的集中解答。</p>
+          </div>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>直播需要预约吗？错过开赛怎么办？</summary>
+            <p>无需预约，开赛前直播大厅会自动展示对应入口。错过的场次在结束后通常 30 分钟内上线完整回看，并提供逐回合索引，可直接跳转关键回合。</p>
+          </details>
+          <details>
+            <summary>回看内容保存多久？可以下载吗？</summary>
+            <p>常规赛事回看保留 90 天，专题企划内容长期归档。平台支持在已登录状态下缓存离线观看，下载内容仅限个人观看，请勿二次分发。</p>
+          </details>
+          <details>
+            <summary>画质可以手动切换吗？</summary>
+            <p>可以。播放器默认根据网络自动选择码率，也支持在设置中锁定清晰度。4K 信号仅对部分重点场次开放，具体以场次页标注为准。</p>
+          </details>
+          <details>
+            <summary>如何申请成为创作者？</summary>
+            <p>通过页面上的「投稿报名」入口提交作品与简介，审核周期约 3 个工作日。通过后可获得素材授权、剪辑工具与数据看板，优秀作品会获得首页推荐。</p>
+          </details>
+          <details>
+            <summary>投稿作品需要满足什么条件？</summary>
+            <p>须为本人原创，赛事素材需使用平台授权渠道，不得包含未授权转播画面。内容需遵守社区规范，避免人身攻击与不实信息。</p>
+          </details>
+          <details>
+            <summary>评论区的讨论规则是什么？</summary>
+            <p>鼓励有依据的观点表达，支持带时间戳的技术讨论；禁止引战、辱骂与刷屏。违规内容会被折叠或删除，多次违规将限制评论权限。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 投稿 CTA -->
+<section id="submit">
+  <div class="wrap">
+    <div class="submit-band">
+      <div>
+        <h2>带上你的镜头，加入企鹅体育内容社区</h2>
+        <p>无论你擅长战术分析、人物纪录还是规则科普，这里都有对应的观众。投稿通道长期开放，官方提供素材授权与制作支持，让好内容被更多人看到。</p>
+      </div>
+      <div class="submit-actions">
+        <button class="btn btn-primary" id="submitBtn2">立即投稿报名</button>
+        <button class="btn btn-ghost" id="contactBtn">联系我们</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 页脚 -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark">Q</span>
+          <span class="brand-text"><b>企鹅体育</b><small>SPORTS MEDIA</small></span>
+        </a>
+        <p>企鹅体育官方网站，专注体育直播在线观看与赛事视频内容。平台以原创节目、专业解说与高清信号为核心，深耕垂直领域，与创作者共同构建值得信赖的内容生态。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#focus">焦点推荐</a>
+        <a href="#videos">赛事视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#rank">数据榜单</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#comments">用户评价</a>
+        <a href="#submit">投稿报名</a>
+        <a href="#news">企业动态</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <a href="#insight">平台解析</a>
+        <a href="#faq">常见问题</a>
+        <a href="#submit">商务合作</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>企鹅体育官方网站 · 版权所有 · 持续运营中</span>
+      <span>内容为原创与正版授权 · 备案号：体ICP备 2026-1108 号</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿报名</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ===== 移动端导航 ===== */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    });
+  });
+
+  /* ===== Toast ===== */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ===== 搜索反馈 ===== */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){ showToast('请输入想看的赛事或创作者'); searchInput.focus(); return; }
+    showToast('已为你筛选「' + q + '」相关的直播与视频');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* ===== 点赞 / 收藏 ===== */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var cur = parseInt(n.textContent, 10) || 0;
+      var liked = btn.classList.toggle('on');
+      n.textContent = String(cur + (liked ? 1 : -1));
+      btn.querySelector('.heart').textContent = liked ? '♥' : '♡';
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var heart = btn.querySelector('.heart');
+      if(heart) heart.textContent = on ? '♥' : '♡';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* ===== 分享 ===== */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = '分享链接：企鹅体育 · 冬冠杯半决赛全场回看';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制，可分享到微信或微博');
+        }).catch(function(){
+          showToast('长按页面链接即可复制分享');
+        });
+      } else {
+        showToast('长按页面链接即可复制分享');
+      }
+    });
+  });
+
+  /* ===== 弹窗 ===== */
+  var mask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  function submitFormHTML(){
+    return '<p>填写基本信息，我们会在 3 个工作日内回复。</p>'
+      + '<input type="text" placeholder="你的昵称 / 创作者名" aria-label="昵称">'
+      + '<input type="text" placeholder="擅长领域，如篮球战术、人物纪录" aria-label="擅长领域">'
+      + '<textarea rows="3" placeholder="简单介绍你的代表作品与投稿方向" aria-label="作品介绍"></textarea>'
+      + '<button class="btn btn-primary" style="width:100%;justify-content:center;" data-ok="投稿信息已提交，我们会尽快联系你">提交报名</button>';
+  }
+
+  function bindFormOk(){
+    var ok = modalBody.querySelector('[data-ok]');
+    if(ok){
+      ok.addEventListener('click', function(){
+        closeModal();
+        showToast(ok.getAttribute('data-ok'));
+      });
+    }
+  }
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿报名', submitFormHTML());
+    bindFormOk();
+  });
+  document.getElementById('submitBtn2').addEventListener('click', function(){
+    openModal('投稿报名', submitFormHTML());
+    bindFormOk();
+  });
+  document.getElementById('contactBtn').addEventListener('click', function(){
+    openModal('联系我们',
+      '<p>商务合作、内容授权与媒体联络，请通过以下方式沟通：</p>'
+      + '<p>合作邮箱：<b>media@penguinsports.example</b></p>'
+      + '<p>创作者支持：<b>creator@penguinsports.example</b></p>'
+      + '<p>工作时间：周一至周五 10:00 – 19:00</p>'
+      + '<button class="btn btn-primary" style="width:100%;justify-content:center;" data-ok="联系方式已准备好，请记录邮箱地址">我已记录</button>');
+    bindFormOk();
+  });
+  document.getElementById('watchBtn').addEventListener('click', function(){
+    showToast('正在进入直播大厅，冬冠杯半决赛信号已就绪');
+    var v = document.getElementById('videos');
+    if(v) v.scrollIntoView({behavior:'smooth'});
+  });
+
+  /* ===== 数字滚动 ===== */
+  var counters = document.querySelectorAll('[data-count]');
+  var counted = false;
+  function runCounters(){
+    if(counted) return;
+    counted = true;
+    counters.forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+      var start = performance.now();
+      var dur = 1100;
+      function tick(now){
+        var p = Math.min((now - start) / dur, 1);
+        var ease = 1 - Math.pow(1 - p, 3);
+        el.textContent = String(Math.round(target * ease));
+        if(p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting) runCounters(); });
+    }, {threshold:.35});
+    var heroStats = document.querySelector('.hero-stats');
+    if(heroStats) io.observe(heroStats);
+  } else {
+    runCounters();
+  }
+
+  /* ===== 回到顶部 ===== */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 560) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ===== 导航高亮 ===== */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 180;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+  </html>
